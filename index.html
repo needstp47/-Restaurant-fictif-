@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <!-- Métadonnées de base -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Bon Goût - Restaurant Gastronomique</title>
+    
+    <!-- Liens vers les feuilles de style -->
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome pour les icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <!-- Styles CSS personnalisés -->
+    <style>
+        /* Style pour la section héros */
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                        url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4');
+            background-size: cover;     /* Couvre tout l'espace disponible */
+            background-position: center; /* Centre l'image */
+            height: 80vh;              /* 80% de la hauteur de l'écran */
+            display: flex;
+            align-items: center;       /* Centre verticalement */
+            justify-content: center;   /* Centre horizontalement */
+            color: white;
+            text-align: center;
+        }
+        
+        /* Style pour les images du menu */
+        .menu-item img {
+            height: 200px;             /* Hauteur fixe pour uniformité */
+            object-fit: cover;         /* Couvre l'espace sans déformation */
+        }
+        
+        /* Style pour l'image de la section À propos */
+        .about-img {
+            height: 100%;             /* Prend toute la hauteur disponible */
+            object-fit: cover;        /* Couvre l'espace sans déformation */
+        }
+    </style>
+</head>
+<body>
+    <!-- ========== BARRE DE NAVIGATION ========== -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <!-- Logo/Nom du restaurant -->
+            <a class="navbar-brand" href="#">Le Bon Goût</a>
+            
+            <!-- Bouton hamburger pour mobile -->
+            <button class="navbar-toggler" type="button" 
+                    data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" 
+                    aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <!-- Liens de navigation -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#accueil">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#menu">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#apropos">À propos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== SECTION HÉROS ========== -->
+    <section id="accueil" class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <!-- Titre principal -->
+                <h1 class="display-4 fw-bold">Le Bon Goût</h1>
+                <!-- Sous-titre -->
+                <p class="lead mb-4">Une expérience culinaire exceptionnelle</p>
+                <!-- Bouton call-to-action -->
+                <a href="#menu" class="btn btn-primary btn-lg">Découvrir notre menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SECTION MENU ========== -->
+    <section id="menu" class="py-5">
+        <div class="container">
+            <!-- Titre de section -->
+            <h2 class="text-center mb-5">Notre Menu</h2>
+            
+            <!-- Grille des plats - système responsive de Bootstrap -->
+            <div class="row g-4">
+                <!-- Plat 1 -->
+                <div class="col-md-4">
+                    <div class="card h-100 menu-item">
+                        <!-- Image du plat -->
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c" 
+                             class="card-img-top" alt="Salade César">
+                        <div class="card-body">
+                            <!-- Nom du plat -->
+                            <h5 class="card-title">Salade César</h5>
+                            <!-- Description -->
+                            <p class="card-text">Laitue romaine, croûtons, parmesan et notre fameuse sauce césar maison.</p>
+                            <!-- Prix -->
+                            <p class="h5 text-primary">5250 FCFA</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Plat 2 -->
+                <div class="col-md-4">
+                    <div class="card h-100 menu-item">
+                        <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641" 
+                             class="card-img-top" alt="Boeuf Bourguignon">
+                        <div class="card-body">
+                            <h5 class="card-title">Boeuf Bourguignon</h5>
+                            <p class="card-text">Boeuf mijoté dans un vin rouge avec carottes, oignons et champignons.</p>
+                            <p class="h5 text-primary">1890 FCFA</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Plat 3 -->
+                <div class="col-md-4">
+                    <div class="card h-100 menu-item">
+                        <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb" 
+                             class="card-img-top" alt="Tarte Tatin">
+                        <div class="card-body">
+                            <h5 class="card-title">Tarte Tatin</h5>
+                            <p class="card-text">Tarte aux pommes caramélisée, servie avec une boule de glace vanille.</p>
+                            <p class="h5 text-primary">8500 FCFA</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SECTION À PROPOS ========== -->
+    <section id="apropos" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Colonne image -->
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4" 
+                         class="img-fluid rounded about-img" 
+                         alt="Photo de notre restaurant">
+                </div>
+                <!-- Colonne texte -->
+                <div class="col-lg-6">
+                    <h2>À propos de nous</h2>
+                    <p>Fondé en 2010, Le Bon Goût est rapidement devenu une référence de la gastronomie française. Notre chef étoilé, Kouassi Stéphane, combine tradition et innovation pour créer des plats mémorables.</p>
+                    <p>Nous nous engageons à utiliser des ingrédients locaux et de saison, en collaborant avec des producteurs régionaux pour offrir une expérience culinaire authentique et durable.</p>
+                    <p>Notre équipe passionnée est dévouée à vous offrir un service exceptionnel dans une atmosphère chaleureuse et élégante.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SECTION CONTACT ========== -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Contactez-nous</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <!-- Formulaire de contact -->
+                    <form>
+                        <!-- Champ Nom -->
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Nom complet</label>
+                            <input type="text" class="form-control" id="name" required>
+                        </div>
+                        <!-- Champ Email -->
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Adresse email</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <!-- Champ Message -->
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Votre message</label>
+                            <textarea class="form-control" id="message" rows="5" required></textarea>
+                        </div>
+                        <!-- Bouton Envoyer -->
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-primary">Envoyer</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PIED DE PAGE ========== -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <!-- Copyright -->
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">&copy; 2025 Le Bon Goût. Tous droits réservés.</p>
+                </div>
+                <!-- Réseaux sociaux -->
+                <div class="col-md-6 text-center text-md-end">
+                    <a href="#" class="text-white mx-2" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="text-white mx-2" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="text-white mx-2" aria-label="Twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle avec Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
